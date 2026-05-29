@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+python-multipart
+chromadb
+pypdf2
+python-docx
+pandas
+numpy
+pytest
